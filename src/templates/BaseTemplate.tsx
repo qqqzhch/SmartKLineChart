@@ -19,19 +19,7 @@ export const BaseTemplate = (props: {
             <h2 className="text-xl">{t('description')}</h2>
           </div>
 
-          <div className="flex justify-between">
-            <nav aria-label="Main navigation">
-              <ul className="flex flex-wrap gap-x-5 text-xl">
-                {props.leftNav}
-              </ul>
-            </nav>
-
-            <nav>
-              <ul className="flex flex-wrap gap-x-5 text-xl">
-                {props.rightNav}
-              </ul>
-            </nav>
-          </div>
+          
         </header>
 
         <main>{props.children}</main>
